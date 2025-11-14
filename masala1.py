@@ -1,0 +1,9 @@
+n=int(input("n="))
+x=0
+k=0
+while n>0:
+    x+=n%10
+    n=n//10
+    k+=1
+print("yig'indi",x)
+print("raqamlar soni",k)
